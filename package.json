@@ -22,6 +22,6 @@
   },
   "homepage": "https://github.com/IgnetStudio/ljwwa#readme",
   "devDependencies": {
-    "svgi": "^1.1.0"
+    "svgi": "^1.1.2"
   }
 }
